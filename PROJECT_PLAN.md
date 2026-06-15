@@ -214,3 +214,48 @@ Accounts-Bookkeeping/
 - FBR compliance = accountants recommend karenge apne clients ko
 - SaaS version mein online backup automatic ho ga
 - Target accountants as resellers — unhe commission do (20-30%)
+
+---
+
+## 🔐 Final Phase: Security & Licensing System (Launch Se Pehle Lazim)
+
+> **Is phase ko complete kiye baghair software sell nahi karna!**
+> **Note:** School-App jaisi same Python architecture — same `license_manager.py` reuse karo.
+
+### Steps:
+
+#### Step 1 — PC ID Generation (Python)
+- [ ] `license_manager.py` — `MachineGuid` → SHA256 (same as School-App)
+- [ ] Multiple company support → same PC ID par multiple company licenses
+
+#### Step 2 — Trial (Server-Side, 30 days)
+- [ ] 30-day trial (Accounts software ke liye zyada time chahiye evaluate karne ke liye)
+- [ ] Server pe register — file nahi
+- [ ] "Trial — X days remaining"
+
+#### Step 3 — License Activation
+- [ ] `XXXX-XXXX-XXXX-XXXX` key (per company ya accountant pack)
+- [ ] `POST /activate` → `{key, pc_id, company_count}` → encrypted save
+
+#### Step 4 — SaaS vs Desktop
+- [ ] Desktop: PC ID based license (same system)
+- [ ] SaaS: Username/password login → server side session (no PC binding needed)
+
+#### Step 5 — Startup Validation
+- [ ] PC ID verify + expiry + 3-din online check
+- [ ] 7-din offline grace (accountants power cuts mein bhi kaam karte hain)
+
+#### Step 6 — Deactivation + Lock
+#### Step 7 — Code Protection (PyArmor + PyInstaller)
+#### Step 8 — Admin License Panel
+
+### Phase Table:
+| Phase | Tasks | Status |
+|-------|-------|--------|
+| Phase 8 | PC ID + Trial (30-day, server) | 🔴 Not Started |
+| Phase 8 | License activation (desktop) | 🔴 Not Started |
+| Phase 8 | SaaS auth system | 🔴 Not Started |
+| Phase 8 | Startup validation | 🔴 Not Started |
+| Phase 8 | Deactivation + lock | 🔴 Not Started |
+| Phase 8 | Admin license panel | 🔴 Not Started |
+| Phase 8 | PyArmor + PyInstaller build | 🔴 Not Started |
