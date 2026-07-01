@@ -151,7 +151,7 @@ Yeh ek **recurring SaaS** bhi ban sakta hai aur ek **one-time desktop license** 
 ## 📁 Planned Folder Structure
 
 ```
-Accounts-Bookkeeping/
+LedgerX/
 ├── app.py                    # Flask backend
 ├── database.py               # All DB models
 ├── db_config.json
@@ -220,12 +220,12 @@ Accounts-Bookkeeping/
 ## 🔐 Final Phase: Security & Licensing System (Launch Se Pehle Lazim)
 
 > **Is phase ko complete kiye baghair software sell nahi karna!**
-> **Note:** School-App jaisi same Python architecture — same `license_manager.py` reuse karo.
+> **Note:** Acadexa jaisi same Python architecture — same `license_manager.py` reuse karo.
 
 ### Steps:
 
 #### Step 1 — PC ID Generation (Python)
-- [ ] `license_manager.py` — `MachineGuid` → SHA256 (same as School-App)
+- [ ] `license_manager.py` — `MachineGuid` → SHA256 (same as Acadexa)
 - [ ] Multiple company support → same PC ID par multiple company licenses
 
 #### Step 2 — Trial (Server-Side, 30 days)
